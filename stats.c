@@ -10,10 +10,10 @@
  *****************************************************************************/
 /**
  * @file stats.c 
- * @brief main file and implementation of the statistical functions
+ * @brief main file, implementation of the statistical functions from Module 1
  *
- * @author 
- * @date 
+ * @author Francisco Alejandro Benitez
+ * @date December - 2026
  *
  */
 
