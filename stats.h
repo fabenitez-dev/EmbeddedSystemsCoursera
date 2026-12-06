@@ -117,4 +117,4 @@ void sort_array(unsigned char test[], int size);
  * @return no return
  */
 
-#endif __STATS_H__
+#endif //__STATS_H__
